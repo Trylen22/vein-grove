@@ -4,12 +4,12 @@
 <script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js"></script>
 <style>html,body{margin:0;height:100%;background:#000;color:#F2F0EB}#v{position:fixed;inset:0}
 .c{position:fixed;left:24px;bottom:18px;max-width:66ch;font:300 15px/1.55 Georgia,serif;color:#9C9A94;text-shadow:0 0 8px #000}
-.c b{font-weight:400;color:#F2F0EB}.c a{color:#F5C77E}</style></head><body><div id="v"></div>
-<div class="c"><b>Vein grove</b>. 42,240 × 23,760 pixels (1.00 gigapixels), 2,048 samples per pixel,
+.c b{font-weight:400;color:#F2F0EB}.c a{color:#F5C77E}.c{display:none}body.info .c{display:block}#ib{position:fixed;left:18px;bottom:16px;width:30px;height:30px;border-radius:50%;border:1px solid rgba(156,154,148,.45);background:rgba(0,0,0,.5);color:#9C9A94;font:italic 15px Georgia,serif;cursor:pointer;z-index:5}#ib:hover,#ib:focus-visible{color:#F5C77E;border-color:#F5C77E;outline:none}body.info #ib{bottom:auto;top:16px}</style></head><body><div id="v"></div>
+<button id="ib" aria-label="Show or hide the description" aria-expanded="false">i</button><div class="c"><b>Vein grove</b>. 42,240 × 23,760 pixels (1.00 gigapixels), 2,048 samples per pixel,
 about 2.1 trillion light paths. Path-traced in Mitsuba 3 on 5 NVIDIA DGX Sparks
 in 7 minutes; one alone would take about 0.6 hours. Scene by Astra. The body's outline is from Andreas Vesalius, De humani corporis fabrica (1543), via Wellcome Collection, CC BY 4.0.
 Every tile is lossless. Scroll to zoom, drag to pan.
 <a href="https://github.com/Trylen22/vein-grove/releases/download/v1/vein-grove-42240x23760.png">Download the full image</a> (lossless PNG, 233 MB).</div>
 <script>OpenSeadragon.setImageFormatsSupported({webp:true});OpenSeadragon({id:"v",tileSources:"image.dzi",prefixUrl:"https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/images/",
 showNavigationControl:false,maxZoomPixelRatio:4,animationTime:0.9,springStiffness:8,visibilityRatio:0.5,
-gestureSettingsMouse:{clickToZoom:false},background:"#000"});</script></body></html>
+gestureSettingsMouse:{clickToZoom:false},background:"#000"});</script><script>const ib=document.getElementById("ib");function t(){const on=document.body.classList.toggle("info");ib.setAttribute("aria-expanded",on)}ib.onclick=t;addEventListener("keydown",e=>{if(e.key==="i"||e.key==="I")t()});</script></body></html>
