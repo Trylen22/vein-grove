@@ -1,0 +1,16 @@
+{
+ "width": 42240,
+ "height": 23760,
+ "spp": 2048,
+ "boxes": [
+  "spark8",
+  "spark10",
+  "spark11",
+  "spark12",
+  "spark13"
+ ],
+ "render_wall_s": 443.9844801425934,
+ "one_box_estimate_s": 2073.6701028347015,
+ "speedup": 4.670591418350268,
+ "total_gsamples": 2055.4186752
+}
